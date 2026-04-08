@@ -13,10 +13,10 @@ public class PolymorphismChild extends PolymorphismParent {
         PolymorphismParent parent = new PolymorphismParent();
         parent.m1();
 
-        PolymorphismChild child = new PolymorphismChild();
-        child.m1();
-
         PolymorphismParent parent1 = new PolymorphismChild();
         parent1.m1();
+
+        PolymorphismChild child = new PolymorphismChild();
+        child.m1();
     }
 }
